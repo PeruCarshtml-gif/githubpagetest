@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'none'; img-src 'self' file: data:; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>Simulacro de PerúCars</title>
+<link rel="icon" type="image/svg+xml" href="bandera-peru.svg">
+<link rel="stylesheet" href="estilos.css">
+<script defer src="Preguntas/AI.js"></script>
+<script defer src="Preguntas/BIIA.js"></script>
+<script defer src="Preguntas/BIIB.js"></script>
+<script defer src="Preguntas/AIIA.js"></script>
+<script defer src="Preguntas/AIIB.js"></script>
+<script defer src="Preguntas/AIIIA.js"></script>
+<script defer src="Preguntas/AIIIB.js"></script>
+<script defer src="Preguntas/AIIIC.js"></script>
+<script defer src="Preguntas/BIIC.js"></script>
+<script defer src="simulacro.js"></script>
+</head>
+<body>
+<header><div class="contenedor barra"><div class="marca-logo"><span class="logo-halo" aria-hidden="true"><img src="Per%C3%BACars_Logo.png" alt="" width="2688" height="1512"></span><img src="Per%C3%BACars_Logo.png" alt="PerúCars" width="2688" height="1512"></div><figure class="referencia-mtc" title="Balotarios de referencia del MTC"><div class="logo-mtc"><img src="Portada-MTC/Content/assets/images/logo2.png" alt="Ministerio de Transportes y Comunicaciones" width="899" height="164"><svg class="borde-mtc" viewBox="0 0 240 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="borde-base" x="2" y="2" width="236" height="44" rx="5" pathLength="100"/><rect class="borde-luz" x="2" y="2" width="236" height="44" rx="5" pathLength="100"/></svg></div></figure><span id="saludo">Bienvenido Postulante!</span>
+<div id="marcador-examen" role="status" aria-live="polite" aria-atomic="true" hidden>
+<span class="marcador-pendientes" title="Pendientes"><span class="solo-lectura">Pendientes: </span><b id="cuenta-pendientes">40</b><span id="pendientes-modo" aria-hidden="true" hidden> pendientes</span></span><span class="marcador-separador" aria-hidden="true">-</span>
+<span class="marcador-correctas" title="Correctas"><span class="solo-lectura">Correctas: </span><b id="cuenta-correctas">00</b></span><span class="marcador-separador" aria-hidden="true">-</span>
+<span class="marcador-incorrectas" title="Incorrectas"><span class="solo-lectura">Incorrectas: </span><b id="cuenta-incorrectas">00</b></span>
+</div></div></header>
+<nav><div class="contenedor nav"><div class="nav-izquierda"><button id="inicio" type="button">▦ Inicio</button><button id="tema-visual" type="button" class="boton-tema" title="Activar modo oscuro"><span id="icono-tema" aria-hidden="true">&#9790;</span><span id="texto-tema">Modo oscuro</span></button></div><div id="controles-examen"><div id="reloj" class="reloj" hidden>Tiempo restante: <span id="tiempo">00:40:00</span></div><div class="herramientas-examen" role="group" aria-label="Herramientas del examen"><button type="button" id="reiniciar" hidden>Reiniciar</button><button type="button" id="agrandar" title="Aumentar el tamaño del texto">Agrandar</button><button type="button" id="achicar" title="Reducir el tamaño del texto">Achicar</button><span id="estado-tamano" class="solo-lectura" role="status"></span></div></div><button id="pantalla-completa" type="button" title="Activar pantalla completa" aria-pressed="false"><svg class="icono-pantalla" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg><span id="texto-pantalla">Pantalla completa</span></button></div></nav>
+<main id="contenido" class="contenedor" data-texto="100">
+<section id="portada"><h1>Examen de Reglas</h1>
+<div class="tarjeta bienvenida"><p class="saludo-anonuevo"><span aria-hidden="true" class="destello-festivo">&#10022;</span><span>&iexcl;Feliz A&ntilde;o Nuevo 2027!</span><span aria-hidden="true" class="destello-festivo">&#10022;</span></p>
+<div id="paso-modo">
+<fieldset class="seleccion-modo"><legend>Modo del simulacro</legend>
+<div class="opciones-modo">
+<label><input type="radio" id="modo-balotario" name="modo" autocomplete="off"><span><strong>Balotario</strong><small>Todas las preguntas con sus respuestas</small></span></label>
+<label><input type="radio" id="modo-practica" name="modo" autocomplete="off"><span><strong>Modo Práctica</strong><small>Aciertos y correcciones en vivo</small></span></label>
+<label><input type="radio" id="modo-examen" name="modo" autocomplete="off"><span><strong>Modo Examen</strong><small>Simulaci&oacute;n real de c&oacute;mo ser&aacute; el examen de reglas</small></span></label>
+</div></fieldset>
+<button id="continuar-modo" class="azul" type="button" disabled>Continuar</button>
+</div>
+<div id="configuracion-postulante" hidden>
+<h2 id="titulo-configuracion">Práctica para postulantes a licencias de conducir</h2>
+<p id="introduccion-examen">Responde <strong>40 preguntas</strong> en <strong>40 minutos</strong>. Para aprobar necesitas <strong>35 aciertos</strong>. Las preguntas y claves proceden de los balotarios físicos, solicita el tuyo con uno de nuestros trabajadores de PerúCars.</p>
+<p id="introduccion-balotario" hidden>Repasa todas las preguntas de tu categor&iacute;a con sus respuestas correctas, sin l&iacute;mite de tiempo.</p>
+<div class="campo-postulante"><label for="nombre-postulante">Postulante</label><input type="text" id="nombre-postulante" placeholder="Escribe tu nombre" maxlength="80" autocomplete="off"></div>
+<div id="categorias" aria-label="Categorías de licencia" aria-describedby="guia-categorias">
+<p class="guia-categorias" id="guia-categorias">Elige la categor&iacute;a de tu brevete</p>
+<section class="bloque-categorias" aria-labelledby="titulo-clase-a">
+<h3 id="titulo-clase-a">Clase A <span>Autos y vehículos mayores</span></h3>
+<div id="categorias-a" class="fila-categorias"></div>
+</section>
+<section class="bloque-categorias bloque-motos" aria-labelledby="titulo-clase-b">
+<h3 id="titulo-clase-b">Clase B <span>Motos y mototaxis</span></h3>
+<div id="categorias-b" class="fila-categorias"></div>
+</section>
+</div><p id="carga" class="detalle" role="status" hidden></p></div></div></section>
+<section id="examen" hidden><h1>Evaluación de conocimientos en la conducción para postulantes<br><span id="clase"></span></h1>
+<div class="examen-distribucion">
+<aside class="historial-preguntas" aria-labelledby="titulo-historial">
+<h2 id="titulo-historial">Respuestas</h2>
+<div id="historial-respuestas" class="historial-respuestas" role="group" aria-label="Historial de las 40 preguntas"></div>
+<p id="historial-vacio" class="historial-vacio">Sin respuestas todav&iacute;a</p>
+</aside>
+<div class="examen-contenido">
+<article class="tarjeta pregunta"><h2 id="tema"></h2><p id="enunciado" tabindex="-1"></p><div id="dibujo"></div><div id="opciones" role="radiogroup" aria-label="Alternativas de respuesta"></div></article>
+<div class="avance"><span id="contador"></span><progress id="progreso" max="40" value="0"></progress><div class="navegacion-preguntas"><button type="button" id="anterior" disabled>← Anterior</button><button type="button" id="siguiente" class="azul" disabled>Siguiente ➜</button></div></div>
+</div>
+<aside class="mapa-preguntas" aria-labelledby="titulo-mapa">
+<h2 id="titulo-mapa">Preguntas</h2>
+<div id="bolillas" class="bolillas" role="group" aria-label="Ir a preguntas respondidas"></div>
+<p id="leyenda-practica" class="mapa-leyenda"><span><i class="muestra-correcta" aria-hidden="true"></i>Correcta</span><span><i class="muestra-incorrecta" aria-hidden="true"></i>Incorrecta</span></p>
+<p id="leyenda-examen" class="mapa-leyenda" hidden><span><i class="muestra-respondida" aria-hidden="true"></i>Respondida</span><span><i class="muestra-pendiente" aria-hidden="true"></i>Pendiente</span></p>
+</aside>
+</div>
+</section>
+
+<section id="balotario" hidden>
+<h1>Balotario de preguntas<br><span id="clase-balotario"></span></h1>
+
+<div class="balotario-distribucion">
+<div class="balotario-contenido">
+<article class="tarjeta pregunta">
+<h2 id="tema-balotario"></h2>
+<p id="enunciado-balotario" tabindex="-1"></p>
+<div id="dibujo-balotario"></div>
+<div id="opciones-balotario" role="group" aria-label="Alternativas y respuesta correcta"></div>
+<p id="clave-balotario" class="clave-no-publicada" hidden>Esta pregunta no tiene una clave publicada.</p>
+</article>
+<div class="avance">
+<span id="contador-balotario" aria-live="polite"></span>
+<progress id="progreso-balotario" value="0" max="1"></progress>
+<div class="navegacion-preguntas"><button type="button" id="anterior-balotario" disabled>&larr; Anterior</button><button type="button" id="siguiente-balotario" class="azul">Siguiente &rarr;</button></div>
+</div>
+</div>
+<aside class="mapa-preguntas mapa-balotario" aria-labelledby="titulo-mapa-balotario">
+<h2 id="titulo-mapa-balotario">Preguntas</h2>
+<div id="bolillas-balotario" class="bolillas bolillas-balotario" role="group" aria-label="Ir a cualquier pregunta del balotario"></div>
+</aside>
+</div>
+</section>
+<section id="resultado" hidden><h1>Resultado del simulacro</h1><div class="tarjeta pregunta"><h2 id="nota" tabindex="-1"></h2><p id="resumen"></p><p id="mensaje-resultado" class="mensaje-resultado" role="status"></p><button class="azul" id="repetir" type="button">Nuevo intento</button></div><div id="revision" class="revisiones"></div></section>
+<noscript>Activa JavaScript para usar el simulacro local.</noscript>
+</main>
+<footer class="pie-pagina"><div class="contenedor"><strong>&copy;Per&uacute;Cars 2026</strong> - El camino hacia tu licencia comienza aqu&iacute;</div></footer>
+<dialog id="aviso"><h2>¡Aviso!</h2><p id="confirmar"></p><div id="campo-nombre-aviso" class="campo-nombre-aviso" hidden><label for="nombre-aviso">&iquest;C&oacute;mo te llamas?</label><input id="nombre-aviso" type="text" placeholder="Escribe tu nombre" maxlength="80" autocomplete="off"></div><p>40 minutos · 40 preguntas · 35 respuestas correctas para aprobar.</p><div class="acciones"><button type="button" id="cancelar">Cerrar</button><button type="button" class="azul" id="comenzar">Comenzar simulacro</button></div></dialog>
+</body></html>

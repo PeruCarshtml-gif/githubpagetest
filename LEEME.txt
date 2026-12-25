@@ -1,0 +1,20 @@
+SIMULACRO DE PERÚCARS
+Práctica independiente. No se conecta al servidor del MTC.
+
+ABRIR
+Abre index.html con doble clic. No necesitas instalar nada ni tener internet. El examen elige 40 preguntas por intento, dura 40 minutos y se aprueba con 35. Cuando hay suficientes preguntas generales y específicas, selecciona 20 de cada grupo. No es posible confirmar el sorteo interno ni la versión exacta de las preguntas que usa el servidor oficial.
+
+EDITAR
+- Diseño: index.html y estilos.css. Comportamiento: simulacro.js.
+- Preguntas que lee el simulacro: Preguntas/AI.js, Preguntas/BIIA.js, etc. Abre el archivo .js de la categoría en tu editor de texto (por ejemplo, VS Code) y conserva las comillas y comas. Guarda y recarga index.html.
+- Cada registro incluye el número y página del PDF, pregunta, alternativas A–D, letra correcta, tema y, cuando figura, el fundamento. La marca revision:true excluye el registro del sorteo para evitar puntuar preguntas dudosas.
+- También hay exportaciones JSON y CSV para consultar o editar por separado. El navegador solo carga los .js; los cambios al CSV o JSON no se sincronizan automáticamente.
+- Imágenes: Imagenes/<categoría>/. El campo imagen va con el enunciado; imagenesOpciones asigna una figura a una letra. Mantén formato PNG y rutas relativas. Confirma la página del PDF si necesitas cotejar el dibujo.
+- Balotarios-PDF conserva los nueve documentos originales. Validacion-bancos.json contiene conteos y observaciones de extracción. Algunas numeraciones se reinician por sección o tienen saltos en el PDF. Cuando el PDF imprime una letra repetida o errónea en una alternativa, se muestra la letra de la columna correspondiente.
+
+REFERENCIA
+Portada-MTC/ contiene una copia de la portada pública para referencia y sus recursos descargados. No incluye lógica ni base de datos del servidor. Los botones de examen de esa portada no ejecutan el simulacro: usa el index.html de la carpeta principal.
+
+Fuentes:
+https://sierdgtt.mtc.gob.pe/Home
+https://www.gob.pe/institucion/mtc/informes-publicaciones/1928110-examen-de-conocimientos-para-postulantes-a-licencias-de-conducir

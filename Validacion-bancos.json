@@ -1,0 +1,474 @@
+{
+  "AI": {
+    "total": 200,
+    "usables": 200,
+    "ilustradas": 67,
+    "PNG": 67,
+    "secciones": {
+      "G": {
+        "filas": 200,
+        "maximo": 200,
+        "huecos": [],
+        "duplicados": []
+      }
+    },
+    "paginas_sin_tablas": [],
+    "rotulos_normalizados": [],
+    "revisar": []
+  },
+  "AIIA": {
+    "total": 224,
+    "usables": 224,
+    "ilustradas": 67,
+    "PNG": 67,
+    "secciones": {
+      "G": {
+        "filas": 200,
+        "maximo": 200,
+        "huecos": [],
+        "duplicados": []
+      },
+      "E": {
+        "filas": 24,
+        "maximo": 24,
+        "huecos": [],
+        "duplicados": []
+      }
+    },
+    "paginas_sin_tablas": [],
+    "rotulos_normalizados": [],
+    "revisar": []
+  },
+  "AIIB": {
+    "total": 270,
+    "usables": 270,
+    "ilustradas": 67,
+    "PNG": 67,
+    "secciones": {
+      "G": {
+        "filas": 200,
+        "maximo": 200,
+        "huecos": [],
+        "duplicados": []
+      },
+      "E": {
+        "filas": 70,
+        "maximo": 71,
+        "huecos": [
+          67
+        ],
+        "duplicados": []
+      }
+    },
+    "paginas_sin_tablas": [],
+    "rotulos_normalizados": [],
+    "revisar": []
+  },
+  "AIIIA": {
+    "total": 272,
+    "usables": 271,
+    "ilustradas": 67,
+    "PNG": 67,
+    "secciones": {
+      "G": {
+        "filas": 200,
+        "maximo": 200,
+        "huecos": [],
+        "duplicados": []
+      },
+      "E": {
+        "filas": 72,
+        "maximo": 72,
+        "huecos": [],
+        "duplicados": []
+      }
+    },
+    "paginas_sin_tablas": [],
+    "rotulos_normalizados": [
+      {
+        "id": "E069-p27",
+        "pagina": 27,
+        "columna": "B",
+        "rotulo_pdf": "C"
+      }
+    ],
+    "revisar": [
+      {
+        "id": "E047-p25",
+        "numero": 47,
+        "pagina": 25,
+        "motivos": [
+          "Clave ausente o ilegible en el PDF"
+        ],
+        "fila": [
+          "47",
+          "Materias específicas",
+          "AIIIA",
+          "Regulación de actividad de transporte",
+          "La hoja de ruta electrónica se debe elaborar",
+          "a) Al culminar el servicio de transporte terrestre",
+          "b) Durante el servicio de transporte terrestre, que incluye la relación de pasajeros",
+          "c) antes del inicio del servicio de transporte terrestre",
+          "d) Durante la venta del pasaje al usuario",
+          "",
+          "Numeral 30.3 del artículo 30 del RENAT."
+        ]
+      }
+    ]
+  },
+  "AIIIB": {
+    "total": 271,
+    "usables": 270,
+    "ilustradas": 67,
+    "PNG": 67,
+    "secciones": {
+      "G": {
+        "filas": 200,
+        "maximo": 200,
+        "huecos": [],
+        "duplicados": []
+      },
+      "E": {
+        "filas": 71,
+        "maximo": 71,
+        "huecos": [],
+        "duplicados": []
+      }
+    },
+    "paginas_sin_tablas": [],
+    "rotulos_normalizados": [
+      {
+        "id": "E010-p22",
+        "pagina": 22,
+        "columna": "B",
+        "rotulo_pdf": "A"
+      },
+      {
+        "id": "E062-p26",
+        "pagina": 26,
+        "columna": "C",
+        "rotulo_pdf": "D"
+      },
+      {
+        "id": "E063-p27",
+        "pagina": 27,
+        "columna": "A",
+        "rotulo_pdf": "C"
+      },
+      {
+        "id": "E063-p27",
+        "pagina": 27,
+        "columna": "C",
+        "rotulo_pdf": "D"
+      },
+      {
+        "id": "E065-p27",
+        "pagina": 27,
+        "columna": "B",
+        "rotulo_pdf": "C"
+      },
+      {
+        "id": "E068-p27",
+        "pagina": 27,
+        "columna": "B",
+        "rotulo_pdf": "C"
+      },
+      {
+        "id": "E071-p27",
+        "pagina": 27,
+        "columna": "B",
+        "rotulo_pdf": "C"
+      }
+    ],
+    "revisar": [
+      {
+        "id": "E046-p25",
+        "numero": 46,
+        "pagina": 25,
+        "motivos": [
+          "Clave ausente o ilegible en el PDF"
+        ],
+        "fila": [
+          "46",
+          "Materias específicas",
+          "",
+          "",
+          "AIIIB",
+          "",
+          "",
+          "Regulación de actividad de transporte",
+          "La hoja de ruta electrónica se debe elaborar",
+          "a) Al culminar el servicio de transporte terrestre",
+          "b) Durante el servicio de transporte terrestre, que incluye la relación de pasajeros",
+          "c) antes del inicio del servicio de transporte terrestre",
+          "d) Durante la venta del pasaje al usuario",
+          "",
+          "Numeral 30.3 del artículo 30 del RENAT."
+        ]
+      }
+    ],
+    "cotejadas_por_columna": [
+      "E062-p26",
+      "E063-p27",
+      "E065-p27",
+      "E068-p27",
+      "E069-p27",
+      "E070-p27",
+      "E071-p27"
+    ]
+  },
+  "AIIIC": {
+    "total": 339,
+    "usables": 338,
+    "ilustradas": 78,
+    "PNG": 110,
+    "secciones": {
+      "G": {
+        "filas": 200,
+        "maximo": 200,
+        "huecos": [],
+        "duplicados": []
+      },
+      "E": {
+        "filas": 139,
+        "maximo": 139,
+        "huecos": [],
+        "duplicados": []
+      }
+    },
+    "paginas_sin_tablas": [],
+    "rotulos_normalizados": [
+      {
+        "id": "E008-p22",
+        "pagina": 22,
+        "columna": "B",
+        "rotulo_pdf": "D"
+      },
+      {
+        "id": "E021-p23",
+        "pagina": 23,
+        "columna": "C",
+        "rotulo_pdf": "D"
+      },
+      {
+        "id": "E039-p25",
+        "pagina": 25,
+        "columna": "D",
+        "rotulo_pdf": "C"
+      },
+      {
+        "id": "E073-p28",
+        "pagina": 28,
+        "columna": "B",
+        "rotulo_pdf": "A"
+      }
+    ],
+    "revisar": [
+      {
+        "id": "E107-p31",
+        "numero": 107,
+        "pagina": 31,
+        "motivos": [
+          "Clave ausente o ilegible en el PDF"
+        ],
+        "fila": [
+          "107",
+          "Materias específicas",
+          "",
+          "",
+          "AIIIC",
+          "",
+          "",
+          "Regulación de actividad de transporte",
+          "La hoja de ruta electrónica se debe elaborar",
+          "a) Al culminar el servicio de transporte terrestre",
+          "b) Durante el servicio de transporte terrestre, que incluye la relación de pasajeros",
+          "c) antes del inicio del servicio de transporte terrestre",
+          "d) Durante la venta del pasaje al usuario",
+          "",
+          "Numeral 30.3 del artículo 30 del RENAT."
+        ]
+      }
+    ]
+  },
+  "BIIA": {
+    "total": 204,
+    "usables": 204,
+    "ilustradas": 4,
+    "PNG": 10,
+    "secciones": {
+      "G": {
+        "filas": 204,
+        "maximo": 204,
+        "huecos": [],
+        "duplicados": []
+      }
+    },
+    "paginas_sin_tablas": [],
+    "rotulos_normalizados": [
+      {
+        "id": "G002-p1",
+        "pagina": 1,
+        "columna": "B",
+        "rotulo_pdf": "A"
+      },
+      {
+        "id": "G009-p1",
+        "pagina": 1,
+        "columna": "D",
+        "rotulo_pdf": "C"
+      },
+      {
+        "id": "G019-p2",
+        "pagina": 2,
+        "columna": "A",
+        "rotulo_pdf": "B"
+      },
+      {
+        "id": "G195-p16",
+        "pagina": 16,
+        "columna": "D",
+        "rotulo_pdf": "C"
+      }
+    ],
+    "revisar": [],
+    "cotejo_pdf_clase_b": {
+      "filas": 204,
+      "con_tres_alternativas": 8,
+      "con_cuatro_alternativas": 196,
+      "preguntas_con_figura": 4
+    }
+  },
+  "BIIB": {
+    "total": 204,
+    "usables": 204,
+    "ilustradas": 4,
+    "PNG": 10,
+    "secciones": {
+      "G": {
+        "filas": 204,
+        "maximo": 204,
+        "huecos": [],
+        "duplicados": []
+      }
+    },
+    "paginas_sin_tablas": [],
+    "rotulos_normalizados": [
+      {
+        "id": "G002-p1",
+        "pagina": 1,
+        "columna": "B",
+        "rotulo_pdf": "A"
+      },
+      {
+        "id": "G009-p1",
+        "pagina": 1,
+        "columna": "D",
+        "rotulo_pdf": "C"
+      },
+      {
+        "id": "G019-p2",
+        "pagina": 2,
+        "columna": "A",
+        "rotulo_pdf": "B"
+      },
+      {
+        "id": "G195-p17",
+        "pagina": 17,
+        "columna": "D",
+        "rotulo_pdf": "C"
+      }
+    ],
+    "revisar": [],
+    "cotejo_pdf_clase_b": {
+      "filas": 204,
+      "con_tres_alternativas": 8,
+      "con_cuatro_alternativas": 196,
+      "preguntas_con_figura": 4
+    }
+  },
+  "BIIC": {
+    "total": 244,
+    "usables": 243,
+    "ilustradas": 4,
+    "PNG": 10,
+    "secciones": {
+      "G": {
+        "filas": 204,
+        "maximo": 204,
+        "huecos": [],
+        "duplicados": []
+      },
+      "E": {
+        "filas": 40,
+        "maximo": 40,
+        "huecos": [],
+        "duplicados": []
+      }
+    },
+    "paginas_sin_tablas": [],
+    "rotulos_normalizados": [
+      {
+        "id": "G002-p1",
+        "pagina": 1,
+        "columna": "B",
+        "rotulo_pdf": "A"
+      },
+      {
+        "id": "G009-p1",
+        "pagina": 1,
+        "columna": "D",
+        "rotulo_pdf": "C"
+      },
+      {
+        "id": "G019-p2",
+        "pagina": 2,
+        "columna": "A",
+        "rotulo_pdf": "B"
+      },
+      {
+        "id": "G195-p17",
+        "pagina": 17,
+        "columna": "D",
+        "rotulo_pdf": "C"
+      }
+    ],
+    "revisar": [
+      {
+        "id": "E028-p20",
+        "numero": 28,
+        "pagina": 20,
+        "motivos": [
+          "Clave ausente o ilegible en el PDF"
+        ],
+        "fila": [
+          "28",
+          "Materias específicas",
+          "BIIC",
+          "Regulación de actividad de transporte",
+          "Periodicidad de la capacitación en materia de seguridad vial",
+          "a) cada dos años",
+          "b) anualmente",
+          "c)cada tres años.",
+          "",
+          "",
+          "Literal c) del artículo 19º del Reglamento Nacional de Vehículos Menores."
+        ]
+      }
+    ],
+    "recuperadas_segundo_cotejo": [
+      "E035-p21",
+      "E036-p21",
+      "E037-p21",
+      "E038-p21",
+      "E039-p21",
+      "E040-p21"
+    ],
+    "cotejo_pdf_clase_b": {
+      "filas": 244,
+      "con_tres_alternativas": 9,
+      "con_cuatro_alternativas": 235,
+      "preguntas_con_figura": 4
+    }
+  }
+}
